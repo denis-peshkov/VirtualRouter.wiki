@@ -1,5 +1,3 @@
-## Frequently Asked Questions
-
 ### Is Virtual Router Free to use?
 
 Yes, Virtual Router is completely Free. If you've paid for it, then I suggest you demand a refund.
